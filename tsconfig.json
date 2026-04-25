@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "module": "ES2022",
+    "target": "ES2022",
+    "noEmit": true,
+    "allowJs": true,
+    "checkJs": true,
+    "moduleResolution": "bundler",
+    "strict": true,
+    "strictNullChecks": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "noImplicitOverride": true,
+    "suppressImplicitAnyIndexErrors": false,
+    "exactOptionalPropertyTypes": true,
+    "isolatedModules": true,
+    "useDefineForClassFields": true
+  },
+  "exclude": [
+    "node_modules"
+  ],
+  "include": [
+    "*.ts",
+    "*.tsx"
+  ]
+}

@@ -1,0 +1,4 @@
+- Run `npm ci` to install
+- Run `npm start` to test in dev mode
+- Run `build:and-run` to test in build mode
+    - Open [http://localhost:9003/](http://localhost:9003/) after building and the server starts

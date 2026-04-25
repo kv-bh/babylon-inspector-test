@@ -1,0 +1,19 @@
+{
+  "name": "babylon-inspector-test",
+  "type": "module",
+  "scripts": {
+    "start": "run-p start:default start:optimized",
+    "start:default": "vite --config vite.config.mjs --mode default",
+    "start:optimized": "vite --config vite.config.mjs --mode optimized",
+    "build": "vite build --config vite.config.mjs",
+    "build:run": "http-server -c-1 -p 9003 temp/build",
+    "build:and-run": "run-s build build:run"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.4.1",
+    "@babylonjs/inspector": "9.4.1",
+    "http-server": "14.1.1",
+    "npm-run-all": "4.1.5",
+    "vite": "8.0.10"
+  }
+}
