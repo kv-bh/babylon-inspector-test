@@ -3,6 +3,9 @@ import { Scene } from "@babylonjs/core/scene";
 import { Vector3 } from "@babylonjs/core/Maths/math.vector";
 import { TargetCamera } from "@babylonjs/core/Cameras/targetCamera";
 
+import "@babylonjs/core/Meshes/thinInstanceMesh";
+import "@babylonjs/core/Materials/Textures/baseTexture.polynomial";
+
 const canvas = document.getElementById("renderCanvas") as HTMLCanvasElement;
 const engine = new Engine(canvas, true);
 
