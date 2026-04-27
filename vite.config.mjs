@@ -17,6 +17,17 @@ export default defineConfig(({mode}) => ({
   },
   optimizeDeps: {
     force: true,
+    include: [
+      'react',
+      'react-dom',
+      'react-dom/client',
+      'react-dom/server',
+      'react/jsx-runtime',
+      'react/jsx-dev-runtime',
+      'scheduler',
+      'use-sync-external-store/shim',
+      'use-sync-external-store/shim/with-selector',
+    ],
     exclude: mode === 'optimized' ? [] : [
       '@babylonjs/addons',
       '@babylonjs/core',
