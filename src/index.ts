@@ -38,6 +38,15 @@ createScene().then((scene) => {
     engine.runRenderLoop(() => {
         scene.render();
     });
+
+    (async () => {
+        try {
+            const inspectorModule = await import('@babylonjs/inspector');
+            inspectorModule.ShowInspector(scene, {});
+        } catch (error) {
+            console.error(error);
+        }
+    })();
 });
 
 window.addEventListener("resize", () => {
